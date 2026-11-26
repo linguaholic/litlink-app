@@ -2,11 +2,11 @@
   <img src="icon_512.png" alt="LitLink app icon" width="180" />
 </p>
 
-<h1 align="center">LitLink — Virtual Audio Cable for Mac</h1>
+<h1 align="center">LitLink — Volume, EQ and Routing for Every App on Your Mac</h1>
 
 <p align="center">
-  A free virtual audio driver for macOS that routes system audio and microphone input to any application.<br/>
-  One-toggle setup, a free per-app volume mixer, no Audio MIDI Setup.
+  A free virtual audio driver and per-app volume mixer for macOS that routes system audio and your microphone to any application.<br/>
+  One-toggle setup, no Audio MIDI Setup. Pro adds an EQ with up to 31 bands, per-app routing and playback on all your devices at once.
 </p>
 
 <p align="center">
@@ -55,12 +55,13 @@ For streamers, podcasters and musicians who need more than one thing going on.
 
 | Feature | Description |
 |---------|-------------|
+| **Play on Several Outputs** | Your Mac plays on speakers, headphones, a TV or a LitLink track at the same time, in sync, each at its own volume. A single app can play on several outputs too. |
 | **Per-App Routing** | Send each app to its own LitLink track (8 tracks, each a separate input in OBS, Discord or your DAW) or straight to a different output device: music on the speakers while the call stays on your AirPods. |
-| **Mix Mode** | Blend apps, mic and system audio into one mix, hear it live, and send that exact mix to your stream, recordings and calls. |
+| **Mix Mode and Hear Yourself** | Blend apps, mic and system audio into one mix and send it to your stream, recordings and calls. Hear your mic or instrument in your headphones with very little delay. |
 | **Mic Sends and Additional Inputs** | Your mic into any track at its own level, plus a second mic or an instrument with its own EQ. |
 | **Volume Boost up to 400%** | Make quiet apps loud, with a limiter that keeps them clean. |
-| **EQ, Limiter and AU Plugins** | Parametric EQ and limiter per app, on your mic and on the final mix, plus any Audio Unit effect. |
-| **Separate-Tracks and Per-Track Recording** | Your mic, your apps and each track as separate files from one take, or Split L/R (mic left, apps right). |
+| **EQ, Limiter and AU Plugins** | An equalizer with 3, 10 or 31 bands or parametric and 35 presets (or your own), for one app, a track or everything you hear, plus a limiter and any Audio Unit effect. |
+| **Separate-Tracks and Per-Track Recording** | Your mic, your apps and each track as separate files from one take, or Dual-Mono (mic left, apps right). |
 | **Multi-Track Editor** | Stack a session's recordings, trim, fade, mix and export. |
 | **Named Tracks and DAW-to-DAW Routing** | Your own track names in OBS, Discord and your DAW, and up to 8 tracks between two DAWs. |
 | **7-Day Free Trial** | Start it in the app. No credit card required. |
@@ -119,7 +120,7 @@ That's it. No Audio MIDI Setup, no multi-output device configuration, no clock s
 | **Architecture** | Universal (Apple Silicon and Intel) |
 | **Minimum macOS** | 14.0 Sonoma (Pro per-app routing needs 14.2) |
 | **Installer** | Signed with Developer ID, notarized by Apple |
-| **Installer Size** | About 8.5 MB |
+| **Installer Size** | About 10.2 MB |
 
 ---
 
@@ -195,7 +196,7 @@ Yes. LitPads is a custom soundboard app for Mac, iPad and iPhone. LitLink routes
 
 ## Download
 
-**[Download the latest LitLink installer](https://github.com/linguaholic/litlink-app/releases/latest)** · macOS 14+ · about 8.5 MB · Signed & notarized by Apple
+**[Download the latest LitLink installer](https://github.com/linguaholic/litlink-app/releases/latest)** · macOS 14+ · about 10.2 MB · Signed & notarized by Apple
 
 Looking for a specific version? Every release is archived on the **[releases page](https://github.com/linguaholic/litlink-app/releases)**.
 
