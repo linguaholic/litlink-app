@@ -240,4 +240,4 @@ LitLink is proprietary software. Free features are available at no cost. Pro fea
 
 ---
 
-Other languages: [Deutsch](README.de.md)
+Other languages: [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Nederlands](README.nl.md) · [Português](README.pt-BR.md)
