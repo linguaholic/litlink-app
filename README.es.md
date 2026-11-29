@@ -45,7 +45,7 @@ Una licencia vale para un máximo de 2 Mac.
 macOS tiene un solo volumen para todo. LitLink añade un mezclador gratis: cada app que reproduce sonido tiene su propio control y su botón de silencio.
 
 **¿Es LitLink una alternativa a SoundSource?**  
-Sí. El volumen por app y el silencio son gratis en LitLink. Pro (29 US$ una vez) añade EQ, volumen de hasta el 400 %, efectos Audio Unit y una salida distinta para cada app. SoundSource cuesta 49 US$. Elige SoundSource si necesitas su Headphone EQ o Magic Boost.
+Sí. El volumen por app y el silencio son gratis en LitLink. Pro (29 US$ una vez) añade EQ, volumen de hasta el 400 %, efectos Audio Unit y una salida distinta para cada app. SoundSource cuesta 49 US$. El EQ de LitLink funciona con auriculares y altavoces. Elige SoundSource si quieres perfiles de corrección ya hechos para tu modelo exacto de auriculares (Headphone EQ), o Magic Boost.
 
 **¿Es LitLink una alternativa a BlackHole o Loopback?**  
 Sí, para enviar el sonido de tu Mac y tu micrófono a otras apps (gratis) y apps concretas a sus propias pistas o salidas (Pro). Elige Loopback (99 US$) si necesitas dispositivos de hasta 64 canales, y BlackHole si quieres solo un controlador de código abierto, sin app. Más: [cable de audio virtual para Mac](https://litpads.app/es/litlink/cable-de-audio-virtual-mac).

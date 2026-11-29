@@ -45,7 +45,7 @@ LitLink는 Mac에 **LitLink Audio Bridge**라는 가상 오디오 기기를 추�
 macOS에는 모든 소리에 적용되는 볼륨이 하나뿐입니다. LitLink는 무료 볼륨 믹서를 추가합니다. 소리를 재생하는 앱마다 슬라이더와 음소거 버튼이 생깁니다.
 
 **LitLink는 SoundSource의 대안인가요?**  
-네. 앱별 볼륨과 음소거는 LitLink에서 무료입니다. Pro(29달러 일회 결제)에서는 EQ, 최대 400% 볼륨, Audio Unit 효과, 앱별 출력 기기가 추가됩니다. SoundSource는 49달러입니다. Headphone EQ나 Magic Boost가 필요하다면 SoundSource를 선택하세요.
+네. 앱별 볼륨과 음소거는 LitLink에서 무료입니다. Pro(29달러 일회 결제)에서는 EQ, 최대 400% 볼륨, Audio Unit 효과, 앱별 출력 기기가 추가됩니다. SoundSource는 49달러입니다. LitLink의 EQ는 헤드폰과 스피커 모두에서 작동합니다. 사용 중인 헤드폰 모델에 맞춘 보정 프로필(Headphone EQ)이나 Magic Boost가 필요하다면 SoundSource를 선택하세요.
 
 **LitLink는 BlackHole이나 Loopback의 대안인가요?**  
 네. Mac의 소리와 마이크를 다른 앱으로 보낼 수 있고(무료), 앱을 각각의 트랙이나 출력으로 보낼 수 있습니다(Pro). 최대 64채널 기기가 필요하면 Loopback(99달러)을, 앱 없이 오픈 소스 드라이버만 원하면 BlackHole을 선택하세요. 영어 비교: [BlackHole alternative for Mac](https://litpads.app/litlink/blackhole-alternative-mac).

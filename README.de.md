@@ -45,7 +45,7 @@ Eine Lizenz gilt für bis zu 2 Macs.
 macOS hat nur eine Lautstärke für alles. LitLink ergänzt einen Lautstärkemixer kostenlos: Jede App, die Ton abspielt, bekommt einen eigenen Regler und eine Stummschaltung. Anleitung: [Lautstärke einzelner Apps am Mac regeln](https://litpads.app/de/litlink/lautstaerke-pro-app-mac).
 
 **Ist LitLink eine Alternative zu SoundSource?**
-Ja. Lautstärke pro App und Stummschalten sind in LitLink kostenlos. Pro (29 US$ einmalig) ergänzt EQ, Lautstärke bis 400 %, Audio-Unit-Effekte und einen eigenen Ausgang für jede App. SoundSource kostet 49 US$. Nimm SoundSource, wenn du dessen Kopfhörer-EQ (Headphone EQ) oder Magic Boost brauchst.
+Ja. Lautstärke pro App und Stummschalten sind in LitLink kostenlos. Pro (29 US$ einmalig) ergänzt EQ, Lautstärke bis 400 %, Audio-Unit-Effekte und einen eigenen Ausgang für jede App. SoundSource kostet 49 US$. Der EQ von LitLink wirkt auf Kopfhörern und Lautsprechern. Nimm SoundSource, wenn du fertige Korrekturprofile für genau dein Kopfhörermodell (Headphone EQ) oder Magic Boost möchtest.
 
 **Ist LitLink eine Alternative zu BlackHole oder Loopback?**
 Ja, um den Ton deines Macs und dein Mikrofon in andere Apps zu schicken (kostenlos) und einzelne Apps auf eigene Spuren oder Ausgänge (Pro). Nimm Loopback (99 US$), wenn du Geräte mit bis zu 64 Kanälen brauchst, und BlackHole, wenn du einen reinen Open-Source-Treiber ohne App möchtest. Mehr: [Virtuelles Audiokabel für den Mac](https://litpads.app/de/litlink/virtuelles-audiokabel-mac).

@@ -45,7 +45,7 @@ LitLinkは、**LitLink Audio Bridge**という仮想オーディオデバイス�
 macOSの音量は1つだけです。LitLinkを使うと、音を出しているアプリごとにスライダーとミュートボタンが無料で使えます。詳しくは[Macでアプリごとに音量を調整する方法](https://litpads.app/ja/litlink/per-app-volume-control-mac)をご覧ください。
 
 **LitLinkはSoundSourceの代わりになりますか？**  
-はい。アプリごとの音量とミュートはLitLinkでは無料です。Pro（買い切り29米ドル）では、EQ、最大400%の音量、Audio Unitエフェクト、アプリごとの出力先が加わります。SoundSourceは49米ドルです。Headphone EQやMagic Boostが必要な場合は、SoundSourceをお選びください。
+はい。アプリごとの音量とミュートはLitLinkでは無料です。Pro（買い切り29米ドル）では、EQ、最大400%の音量、Audio Unitエフェクト、アプリごとの出力先が加わります。SoundSourceは49米ドルです。LitLinkのEQは、ヘッドホンでもスピーカーでも使えます。お使いのヘッドホンの機種に合わせた補正プロファイル（Headphone EQ）やMagic Boostが必要な場合は、SoundSourceをお選びください。
 
 **LitLinkはBlackHoleやLoopbackの代わりになりますか？**  
 はい。Macの音声とマイクをほかのアプリに送れます（無料）。アプリを個別のトラックや出力に送ることもできます（Pro）。最大64チャンネルのデバイスが必要な場合はLoopback（99米ドル）、アプリなしのオープンソースのドライバーだけが欲しい場合はBlackHoleをお選びください。詳しくは[Mac用の仮想オーディオケーブル](https://litpads.app/ja/litlink/virtual-audio-cable-mac)をご覧ください。

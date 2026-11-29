@@ -201,7 +201,7 @@ macOS has one volume for everything. LitLink adds a volume mixer for free: every
 <details>
 <summary><strong>Is LitLink a SoundSource alternative?</strong></summary>
 <br/>
-Yes. LitLink's per-app volume and mute are free; Pro ($29 once) adds an EQ, volume up to 400%, Audio Unit effects and a separate output for each app. SoundSource costs $49. Choose SoundSource if you need its Headphone EQ or Magic Boost. Full comparison: [SoundSource alternative for Mac](https://litpads.app/litlink/soundsource-alternative-mac).
+Yes. LitLink's per-app volume and mute are free; Pro ($29 once) adds an EQ, volume up to 400%, Audio Unit effects and a separate output for each app. SoundSource costs $49. LitLink's EQ works on headphones and speakers. Choose SoundSource if you want ready-made correction profiles for your exact headphone model (its Headphone EQ), or Magic Boost. Full comparison: [SoundSource alternative for Mac](https://litpads.app/litlink/soundsource-alternative-mac).
 </details>
 
 <details>

@@ -45,7 +45,7 @@ Een licentie geldt voor maximaal 2 Macs.
 macOS heeft één volume voor alles. LitLink voegt gratis een volumemixer toe: elke app die geluid afspeelt krijgt een eigen schuifregelaar en dempknop.
 
 **Is LitLink een alternatief voor SoundSource?**  
-Ja. Volume per app en dempen zijn gratis in LitLink. Pro (US$ 29 eenmalig) voegt EQ, volume tot 400%, Audio Unit-effecten en een aparte uitgang per app toe. SoundSource kost US$ 49. Kies SoundSource als je Headphone EQ of Magic Boost nodig hebt.
+Ja. Volume per app en dempen zijn gratis in LitLink. Pro (US$ 29 eenmalig) voegt EQ, volume tot 400%, Audio Unit-effecten en een aparte uitgang per app toe. SoundSource kost US$ 49. De EQ van LitLink werkt op koptelefoons en luidsprekers. Kies SoundSource als je kant-en-klare correctieprofielen voor precies jouw koptelefoonmodel (Headphone EQ) of Magic Boost wilt.
 
 **Is LitLink een alternatief voor BlackHole of Loopback?**  
 Ja, om het geluid van je Mac en je microfoon naar andere apps te sturen (gratis) en losse apps naar hun eigen sporen of uitgangen (Pro). Kies Loopback (US$ 99) als je apparaten met maximaal 64 kanalen nodig hebt, en BlackHole als je alleen een opensourcedriver zonder app wilt. Vergelijking in het Engels: [BlackHole alternative for Mac](https://litpads.app/litlink/blackhole-alternative-mac).
