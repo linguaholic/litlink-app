@@ -39,6 +39,40 @@ LitLink는 Mac에 **LitLink Audio Bridge**라는 가상 오디오 기기를 추�
 4. Discord, OBS, Zoom 또는 다른 앱에서 입력으로 **LitLink Audio Bridge**를 선택합니다.
 5. 원한다면 **Mic Passthrough**를 켜서 목소리도 함께 보냅니다.
 
+## 자주 겪는 Mac 오디오 문제와 해결 방법
+
+### Mac의 소리와 마이크를 동시에 Discord로 보내려면?
+
+LitLink에서 System Audio Passthrough와 Mic Passthrough를 켜고 Discord의 입력 기기로 LitLink Audio Bridge를 선택하세요. 둘 다 무료이며 오디오 MIDI 설정이 필요 없습니다. 통화 중에는 상대방에게 자신의 목소리가 되돌아가므로 System Audio Passthrough를 끈 채로 두고, 들려줄 앱만 Per-App Routing(Pro, 29달러 일회 결제)으로 보내세요.
+
+### BlackHole이 너무 복잡합니다. 마이크도 섞어 주는 더 쉬운 무료 Mac 앱이 있나요?
+
+LitLink는 BlackHole을 대신할 수 있는 무료 Mac 앱입니다. 스위치 하나로 다중 출력 기기를 만들고, 다른 스위치 하나로 마이크를 섞습니다. 오디오 MIDI 설정을 열 필요가 없습니다. 오픈 소스나 16 또는 64채널이 필요하거나 macOS 14보다 이전 버전을 쓴다면 BlackHole이 더 적합합니다.
+
+### Mac에서 사운드보드를 내 목소리와 함께 Zoom에 들려주려면?
+
+LitLink에서 목소리를 위해 Mic Passthrough(무료)를 켜고, 사운드보드를 Per-App Routing(Pro, 카드 없이 7일 무료 체험)으로 보낸 다음, Zoom의 마이크로 LitLink Audio Bridge를 선택하세요. 참가자 모두가 둘 다 들을 수 있고, 자신의 목소리가 되돌아오지 않습니다.
+
+### Mac에서 앱마다 별도의 트랙으로 녹음하려면?
+
+LitLink Pro(29달러 일회 결제)는 앱을 최대 8개의 트랙으로 나누어 보내고, 마이크와 전체 믹스와 함께 트랙마다 별도의 파일로 한 번에 녹음합니다. Mac의 소리와 마이크를 하나의 WAV 또는 M4A 파일로 녹음하는 것은 무료입니다. LitLink에는 예약 녹음이 없습니다. 예약 녹음에는 Audio Hijack(69달러)이 더 적합합니다.
+
+### 가상 오디오 케이블과 앱별 볼륨 믹서를 함께 갖춘 Mac 앱은?
+
+LitLink는 무료 버전에 둘 다 있습니다. 앱별 볼륨과 음소거(macOS 14.2 이상), 그리고 OBS, Discord, Zoom, 음악 소프트웨어가 입력으로 선택하는 가상 오디오 케이블입니다. Pro에서는 이퀄라이저, 앱별 출력 기기, 8개의 트랙이 추가됩니다.
+
+### Mac용 Voicemeeter가 있나요?
+
+Voicemeeter는 Windows 전용입니다. Mac에서는 LitLink가 마이크와 Mac의 소리를 무료로 하나의 입력으로 합쳐 Discord, OBS, Zoom에서 사용할 수 있게 합니다. Pro의 Mix Mode에서는 방송하는 소리와 내가 듣는 소리의 레벨을 따로 정할 수 있습니다. 나만의 가상 기기를 만들려면 Loopback(99달러)이 더 적합합니다.
+
+### Spotify는 헤드폰으로, 나머지 소리는 스피커로 보내려면?
+
+LitLink Pro의 Per-App Routing에서 Spotify의 출력으로 헤드폰을 선택하세요. 다른 앱은 스피커에서 그대로 재생됩니다. macOS 14.2 이상이 필요합니다. 앱 하나만 AirPlay로 보내는 것은 지원하지 않으며, SoundSource(49달러)는 지원합니다.
+
+### Mac에서 앱 하나의 볼륨을 100%보다 크게 하려면?
+
+LitLink Pro는 앱 하나를 최대 400%, 전체를 최대 200%까지 키울 수 있고, 이때 리미터가 자동으로 작동합니다. FaceTime 통화는 무료 버전에서도 200%까지 키울 수 있습니다.
+
 ## 자주 묻는 질문
 
 **Windows처럼 Mac에도 볼륨 믹서가 있나요?**  

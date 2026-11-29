@@ -39,6 +39,40 @@ Eine Lizenz gilt für bis zu 2 Macs.
 4. Wähle in Discord, OBS, Zoom oder einer anderen App **LitLink Audio Bridge** als Eingang.
 5. Wenn du magst: Schalte **Mic Passthrough** ein, damit auch deine Stimme ankommt.
 
+## Häufige Audio-Probleme am Mac, gelöst
+
+### Wie schicke ich den Ton meines Macs und mein Mikrofon gleichzeitig an Discord?
+
+Schalte in LitLink System Audio Passthrough und Mic Passthrough ein und wähl in Discord LitLink Audio Bridge als Eingabegerät. Beides ist kostenlos und braucht kein Audio-MIDI-Setup. In einem Anruf würden sich die anderen so selbst hören: Lass dann System Audio Passthrough aus und schick nur die gewünschten Apps über Per-App Routing (Pro, einmalig 29 US$).
+
+### BlackHole ist mir zu kompliziert. Gibt es eine einfachere kostenlose Alternative für den Mac, die mein Mikrofon dazumischt?
+
+LitLink ist eine kostenlose Alternative zu BlackHole, die mit einem Schalter das Multiausgangsgerät baut und mit einem zweiten dein Mikrofon dazumischt. Das Audio-MIDI-Setup musst du nie öffnen. BlackHole passt besser, wenn du Open Source oder 16 oder 64 Kanäle willst oder dein Mac ein macOS vor Version 14 hat.
+
+### Wie spiele ich am Mac ein Soundboard zusammen mit meiner Stimme in Zoom ab?
+
+Schalte in LitLink Mic Passthrough (kostenlos) für deine Stimme ein, schick das Soundboard über Per-App Routing (Pro, 7 Tage testen ohne Kreditkarte) und wähl in Zoom LitLink Audio Bridge als Mikrofon. Alle im Meeting hören beides, und niemand hört sich selbst.
+
+### Wie nehme ich am Mac jede App auf einer eigenen Spur auf?
+
+LitLink Pro (einmalig 29 US$) schickt Apps auf bis zu 8 getrennte Spuren und nimmt jede Spur in einem Durchgang in eine eigene Datei auf, dazu dein Mikrofon und den ganzen Mix. Den Ton deines Macs und dein Mikrofon in eine WAV- oder M4A-Datei aufzunehmen ist kostenlos. LitLink hat keine Aufnahme-Timer; für Aufnahmen nach Zeitplan passt Audio Hijack (69 US$) besser.
+
+### Welche Mac-App verbindet ein virtuelles Audiokabel mit einem Lautstärkemixer pro App?
+
+LitLink hat beides in der kostenlosen Version: Lautstärke und Stummschalten für jede App (ab macOS 14.2) und ein virtuelles Audiokabel, das OBS, Discord, Zoom und Musiksoftware als Eingang wählen. Pro ergänzt einen Equalizer, einen Ausgang für jede App und 8 Spuren.
+
+### Gibt es Voicemeeter für den Mac?
+
+Voicemeeter läuft nur unter Windows. Auf dem Mac mischt LitLink dein Mikrofon und den Ton deines Macs kostenlos zu einem Eingang für Discord, OBS und Zoom. Mix Mode in Pro hat getrennte Pegel für das, was du streamst, und das, was du hörst. Loopback (99 US$) passt besser, wenn du eigene virtuelle Geräte bauen willst.
+
+### Wie schicke ich Spotify an meine Kopfhörer und alles andere an die Lautsprecher?
+
+Wähl in Per-App Routing von LitLink Pro für Spotify deine Kopfhörer als Ausgang; alle anderen Apps spielen weiter über die Lautsprecher. Das braucht macOS 14.2 oder neuer. AirPlay-Ausgänge gehen für einzelne Apps nicht, SoundSource (49 US$) kann das.
+
+### Wie mache ich am Mac eine App lauter als 100 %?
+
+LitLink Pro hebt eine einzelne App auf bis zu 400 % und alles zusammen auf bis zu 200 % an, und ein Limiter schaltet sich dabei von selbst ein. FaceTime-Anrufe gehen schon in der kostenlosen Version bis 200 %.
+
 ## Häufige Fragen
 
 **Gibt es für den Mac einen Lautstärkemixer wie unter Windows?**

@@ -39,6 +39,40 @@ LitLinkは、**LitLink Audio Bridge**という仮想オーディオデバイス�
 4. Discord、OBS、Zoomなどのアプリで、入力に**LitLink Audio Bridge**を選びます。
 5. 必要に応じて**Mic Passthrough**をオンにすると、自分の声も送れます。
 
+## Macの音声でよくある困りごとと解決方法
+
+### Macの音とマイクを同時にDiscordへ送るには？
+
+LitLinkでSystem Audio PassthroughとMic Passthroughをオンにし、Discordの入力デバイスにLitLink Audio Bridgeを選びます。どちらも無料で、Audio MIDI設定は不要です。通話では相手に自分の声が返って聞こえてしまうため、System Audio Passthroughはオフのままにし、聞かせたいアプリだけをPer-App Routing（Pro、買い切り29米ドル）で送ってください。
+
+### BlackHoleは難しすぎます。マイクもミックスできる、もっと簡単な無料のMacアプリはありますか？
+
+LitLinkは、BlackHoleの代わりになる無料のMacアプリです。スイッチ1つで複数出力装置を作成し、もう1つのスイッチでマイクの音をミックスします。Audio MIDI設定を開く必要はありません。オープンソース、16または64チャンネル、14より古いmacOSが必要な場合は、BlackHoleのほうが適しています。
+
+### MacでサウンドボードをZoomに流しながら、自分の声も届けるには？
+
+LitLinkで、声のためにMic Passthrough（無料）をオンにし、サウンドボードをPer-App Routing（Pro、カード不要の7日間の無料体験つき）で送り、ZoomのマイクにLitLink Audio Bridgeを選びます。参加者全員に両方が聞こえ、自分の声が返って聞こえる人はいません。
+
+### Macでアプリごとに別々のトラックへ録音するには？
+
+LitLink Pro（買い切り29米ドル）は、アプリを最大8つのトラックに分けて送り、マイクとミックス全体と一緒に、トラックごとのファイルへ一度に録音します。Macの音とマイクを1つのWAVまたはM4Aファイルに録音するのは無料です。LitLinkに予約録音はありません。予約録音にはAudio Hijack（69米ドル）のほうが適しています。
+
+### 仮想オーディオケーブルとアプリごとの音量ミキサーを兼ねたMacアプリは？
+
+LitLinkは無料版に両方を備えています。アプリごとの音量とミュート（macOS 14.2以降）と、OBS、Discord、Zoom、音楽ソフトが入力として選べる仮想オーディオケーブルです。Proでは、イコライザー、アプリごとの出力先、8つのトラックが加わります。
+
+### VoicemeeterのMac版はありますか？
+
+VoicemeeterはWindows専用です。Macでは、LitLinkがマイクとMacの音を無料で1つの入力にまとめ、Discord、OBS、Zoomで使えます。ProのMix Modeでは、配信する音と自分が聞く音のレベルを別々に設定できます。独自の仮想デバイスを作りたい場合は、Loopback（99米ドル）のほうが適しています。
+
+### Spotifyだけをヘッドホンに、ほかの音をスピーカーに出すには？
+
+LitLink ProのPer-App Routingで、Spotifyの出力先にヘッドホンを選びます。ほかのアプリはスピーカーのままです。macOS 14.2以降が必要です。アプリ単位のAirPlay出力には対応していません。SoundSource（49米ドル）なら可能です。
+
+### Macで1つのアプリの音量を100%より大きくするには？
+
+LitLink Proでは、1つのアプリを最大400%、全体を最大200%まで上げられ、リミッターが自動で働きます。FaceTimeの通話は無料版でも200%まで上げられます。
+
 ## よくある質問
 
 **WindowsのようなMac用の音量ミキサーはありますか？**  
