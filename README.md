@@ -2,7 +2,7 @@
   <img src="icon_512.png" alt="LitLink app icon" width="180" />
 </p>
 
-<h1 align="center">LitLink — Volume, EQ and Routing for Every App on Your Mac</h1>
+<h1 align="center">LitLink — Virtual Audio Cable for Mac: Volume, EQ and Routing for Every App</h1>
 
 <p align="center">
   A free virtual audio driver and per-app volume mixer for macOS that routes system audio and your microphone to any application.<br/>
