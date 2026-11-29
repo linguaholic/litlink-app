@@ -192,6 +192,36 @@ Yes, with Safari: open the site in Safari and choose File > Add to Dock. The web
 Yes. LitPads is a custom soundboard app for Mac, iPad and iPhone. LitLink routes LitPads audio to Discord, OBS, Zoom or any other app.
 </details>
 
+<details>
+<summary><strong>Is there a volume mixer for Mac like the one on Windows?</strong></summary>
+<br/>
+macOS has one volume for everything. LitLink adds a volume mixer for free: every app that plays sound gets its own slider and mute button, in the app and in the menu bar, with a master fader for all of them.
+</details>
+
+<details>
+<summary><strong>Is LitLink a SoundSource alternative?</strong></summary>
+<br/>
+Yes. LitLink's per-app volume and mute are free; Pro ($29 once) adds an EQ, volume up to 400%, Audio Unit effects and a separate output for each app. SoundSource costs $49. Choose SoundSource if you need its Headphone EQ or Magic Boost. Full comparison: [SoundSource alternative for Mac](https://litpads.app/litlink/soundsource-alternative-mac).
+</details>
+
+<details>
+<summary><strong>Is LitLink a Loopback alternative?</strong></summary>
+<br/>
+Yes, for sending your Mac's sound and your mic into other apps (free) and single apps to their own tracks or outputs (Pro, $29). Choose Loopback ($99) if you need devices with up to 64 channels or want to wire devices together freely. Full comparison: [Loopback alternative for Mac](https://litpads.app/litlink/loopback-alternative-mac).
+</details>
+
+<details>
+<summary><strong>Does LitLink have an equalizer for Mac?</strong></summary>
+<br/>
+Yes, in Pro (7-day free trial, no card): 3, 10 or 31 bands or parametric, with 35 presets, for one app, a track or everything you hear, with a limiter. The equalizer is not part of the free version. More: [Equalizer for Mac](https://litpads.app/litlink/mac-equalizer).
+</details>
+
+<details>
+<summary><strong>How do I record internal (system) audio on a Mac?</strong></summary>
+<br/>
+Turn on System Audio Passthrough in LitLink and press Record: everything your Mac plays goes into a WAV file, free and without a time limit. With Mic Passthrough on, your voice is in it too. Step by step: [Record audio on your Mac](https://litpads.app/litlink/record-audio-mac).
+</details>
+
 ---
 
 ## Download
@@ -207,3 +237,7 @@ Learn more at **[litpads.app/litlink](https://litpads.app/litlink)**
 ## License
 
 LitLink is proprietary software. Free features are available at no cost. Pro features require a paid license. See [Terms of Service](https://litpads.app/terms) for details.
+
+---
+
+Other languages: [Deutsch](README.de.md)
