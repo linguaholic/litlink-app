@@ -98,4 +98,4 @@ No LitLink, clique em **Uninstall Driver** na parte de baixo da barra lateral e 
 
 ## Support
 
-Em inglês ou alemão: [support@litpads.app](mailto:support@litpads.app)
+No novo [Discord do LitLink](https://discord.gg/8dSZhchKXA), em inglês ou alemão. Em português: [support@litpads.app](mailto:support@litpads.app)

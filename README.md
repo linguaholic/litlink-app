@@ -270,6 +270,12 @@ Learn more at **[litpads.app/litlink](https://litpads.app/litlink)**
 
 ---
 
+## Support
+
+Get help from the developer and other users on the new **[LitLink Discord](https://discord.gg/8dSZhchKXA)**, in English or German. Other languages: [support@litpads.app](mailto:support@litpads.app)
+
+---
+
 ## License
 
 LitLink is proprietary software. Free features are available at no cost. Pro features require a paid license. See [Terms of Service](https://litpads.app/terms) for details.
