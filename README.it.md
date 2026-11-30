@@ -55,7 +55,7 @@ In LitLink attiva Mic Passthrough (gratis) per la voce, invia la soundboard con 
 
 ### Come registro ogni app sulla propria traccia su Mac?
 
-LitLink Pro (29 US$ una volta) invia le app a un massimo di 8 tracce separate e registra ogni traccia nel proprio file in un'unica registrazione, insieme al microfono e al mix completo. Registrare l'audio del Mac e il microfono in un file WAV o M4A è gratis. LitLink non ha timer; per registrazioni programmate è più adatto Audio Hijack (69 US$).
+LitLink Pro (29 US$ una volta) invia le app a un massimo di 8 tracce separate e registra ogni traccia nel proprio file in un'unica registrazione, insieme al microfono e al mix completo. Registrare l'audio del Mac e il microfono in un file WAV è gratis. LitLink non ha timer; per registrazioni programmate è più adatto Audio Hijack (69 US$).
 
 ### Quale app per Mac unisce un cavo audio virtuale e un mixer del volume per app?
 

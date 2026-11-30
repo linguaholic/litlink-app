@@ -55,7 +55,7 @@ Dans LitLink, activez Mic Passthrough (gratuit) pour votre voix, envoyez la soun
 
 ### Comment enregistrer chaque app sur sa propre piste sur Mac ?
 
-LitLink Pro (29 $ US une fois) envoie les apps sur 8 pistes séparées au maximum et enregistre chaque piste dans son propre fichier en une seule prise, avec votre micro et le mix complet. Enregistrer le son de votre Mac et votre micro dans un fichier WAV ou M4A est gratuit. LitLink n'a pas de minuterie ; pour des enregistrements programmés, Audio Hijack (69 $ US) convient mieux.
+LitLink Pro (29 $ US une fois) envoie les apps sur 8 pistes séparées au maximum et enregistre chaque piste dans son propre fichier en une seule prise, avec votre micro et le mix complet. Enregistrer le son de votre Mac et votre micro dans un fichier WAV est gratuit. LitLink n'a pas de minuterie ; pour des enregistrements programmés, Audio Hijack (69 $ US) convient mieux.
 
 ### Quelle app Mac réunit un câble audio virtuel et un mixeur de volume par app ?
 

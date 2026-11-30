@@ -55,7 +55,7 @@ No LitLink, ative o Mic Passthrough (grátis) para a sua voz, envie o soundboard
 
 ### Como gravo cada app em sua própria faixa no Mac?
 
-O LitLink Pro (US$ 29 uma vez) envia os apps para até 8 faixas separadas e grava cada faixa em seu próprio arquivo de uma só vez, junto com o microfone e a mixagem completa. Gravar o som do Mac e o microfone em um arquivo WAV ou M4A é grátis. O LitLink não tem temporizador; para gravações agendadas, o Audio Hijack (US$ 69) é mais indicado.
+O LitLink Pro (US$ 29 uma vez) envia os apps para até 8 faixas separadas e grava cada faixa em seu próprio arquivo de uma só vez, junto com o microfone e a mixagem completa. Gravar o som do Mac e o microfone em um arquivo WAV é grátis. O LitLink não tem temporizador; para gravações agendadas, o Audio Hijack (US$ 69) é mais indicado.
 
 ### Qual app de Mac combina um cabo de áudio virtual com um mixer de volume por app?
 

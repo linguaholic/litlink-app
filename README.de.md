@@ -55,7 +55,7 @@ Schalte in LitLink Mic Passthrough (kostenlos) für deine Stimme ein, schick das
 
 ### Wie nehme ich am Mac jede App auf einer eigenen Spur auf?
 
-LitLink Pro (einmalig 29 US$) schickt Apps auf bis zu 8 getrennte Spuren und nimmt jede Spur in einem Durchgang in eine eigene Datei auf, dazu dein Mikrofon und den ganzen Mix. Den Ton deines Macs und dein Mikrofon in eine WAV- oder M4A-Datei aufzunehmen ist kostenlos. LitLink hat keine Aufnahme-Timer; für Aufnahmen nach Zeitplan passt Audio Hijack (69 US$) besser.
+LitLink Pro (einmalig 29 US$) schickt Apps auf bis zu 8 getrennte Spuren und nimmt jede Spur in einem Durchgang in eine eigene Datei auf, dazu dein Mikrofon und den ganzen Mix. Den Ton deines Macs und dein Mikrofon in eine WAV-Datei aufzunehmen ist kostenlos. LitLink hat keine Aufnahme-Timer; für Aufnahmen nach Zeitplan passt Audio Hijack (69 US$) besser.
 
 ### Welche Mac-App verbindet ein virtuelles Audiokabel mit einem Lautstärkemixer pro App?
 

@@ -140,7 +140,7 @@ In LitLink, turn on Mic Passthrough (free) for your voice, send the soundboard t
 
 ### How do I record each app on its own track on a Mac?
 
-LitLink Pro ($29 once) sends apps to up to 8 separate tracks and records each track to its own file in one take, together with your mic and the whole mix. Recording your Mac's sound and your mic into one WAV or M4A file is free. LitLink has no recording timers; for recordings on a schedule, Audio Hijack ($69) is the better fit.
+LitLink Pro ($29 once) sends apps to up to 8 separate tracks and records each track to its own file in one take, together with your mic and the whole mix. Recording your Mac's sound and your mic into one WAV file is free. LitLink has no recording timers; for recordings on a schedule, Audio Hijack ($69) is the better fit.
 
 ### Which Mac app combines a virtual audio cable with a per-app volume mixer?
 

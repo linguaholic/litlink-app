@@ -55,7 +55,7 @@ En LitLink, activa Mic Passthrough (gratis) para tu voz, envía la soundboard co
 
 ### ¿Cómo grabo cada app en su propia pista en Mac?
 
-LitLink Pro (29 US$ una vez) envía las apps a un máximo de 8 pistas separadas y graba cada pista en su propio archivo en una sola toma, junto con tu micrófono y la mezcla completa. Grabar el sonido de tu Mac y tu micrófono en un archivo WAV o M4A es gratis. LitLink no tiene temporizadores; para grabar a horas programadas es mejor opción Audio Hijack (69 US$).
+LitLink Pro (29 US$ una vez) envía las apps a un máximo de 8 pistas separadas y graba cada pista en su propio archivo en una sola toma, junto con tu micrófono y la mezcla completa. Grabar el sonido de tu Mac y tu micrófono en un archivo WAV es gratis. LitLink no tiene temporizadores; para grabar a horas programadas es mejor opción Audio Hijack (69 US$).
 
 ### ¿Qué app de Mac combina un cable de audio virtual con un mezclador de volumen por app?
 

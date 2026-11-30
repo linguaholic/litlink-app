@@ -55,7 +55,7 @@ Zet in LitLink Mic Passthrough (gratis) aan voor je stem, stuur het soundboard v
 
 ### Hoe neem ik op een Mac elke app op een eigen spoor op?
 
-LitLink Pro (US$ 29 eenmalig) stuurt apps naar maximaal 8 aparte sporen en neemt elk spoor in één keer op in een eigen bestand, samen met je microfoon en de hele mix. Het geluid van je Mac en je microfoon opnemen in één WAV- of M4A-bestand is gratis. LitLink heeft geen timers; voor geplande opnamen past Audio Hijack (US$ 69) beter.
+LitLink Pro (US$ 29 eenmalig) stuurt apps naar maximaal 8 aparte sporen en neemt elk spoor in één keer op in een eigen bestand, samen met je microfoon en de hele mix. Het geluid van je Mac en je microfoon opnemen in één WAV-bestand is gratis. LitLink heeft geen timers; voor geplande opnamen past Audio Hijack (US$ 69) beter.
 
 ### Welke Mac-app combineert een virtuele audiokabel met een volumemixer per app?
 
